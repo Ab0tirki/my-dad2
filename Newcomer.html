@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>يا أبوي… أنا امتدادك</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Cairo', 'ui-sans-serif', 'system-ui'] },
+          colors: { sand: '#F4E9D8', clay: '#C2A68D', ember: '#8A6E52', ink: '#1C1917', gold: '#C9A227' }
+        }
+      }
+    }
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <style>
+    html,body{height:100%;background:#F6F0E6;}
+    .section{min-height:100vh;display:grid;place-items:center;padding:5rem 1.25rem;}
+    .reveal{opacity:0;transform:translateY(30px);}
+    .img-frame{border:8px solid rgba(0,0,0,0.06);box-shadow:0 20px 50px rgba(0,0,0,0.2);}
+  </style>
+</head>
+<body class="font-sans text-ink">
+
+<section class="section" id="child">
+  <div class="max-w-5xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
+    <figure class="reveal">
+      <img src="https://cdn.discordapp.com/attachments/1274361437992779829/1430082321184194620/1447-04-29_08.14.19_23b35cf8.jpg?ex=68f87b73&is=68f729f3&hm=4ef4e6932507c173fb86810823fb52ae420bfad62ada07dc3d0d3d23daad0ed1&" alt="صورة الطفولة" class="w-full rounded-2xl img-frame object-cover" />
+    </figure>
+    <div class="reveal">
+      <h2 class="text-3xl font-bold">🧒 الطفولة – البدايات</h2>
+      <p class="mt-4 text-lg leading-8 text-ink/80">كنت أشوف الدنيا من عيونك، وأتعلم من خطواتك. ما كنت أفهم ليه تتعب، بس كنت أعرف إن تعبك عشاني.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-sand/40" id="uni">
+  <div class="max-w-5xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
+    <figure class="reveal">
+      <img src="https://cdn.discordapp.com/attachments/1274361437992779829/1430082322258067466/1447-04-29_08.15.13_77d8c863.jpg?ex=68f87b73&is=68f729f3&hm=bb8f012d9d602457326604c0a8290d952437a591744dd19a4c57510eb77168a8&" alt="صورة المرحلة الجامعية" class="w-full rounded-2xl img-frame object-cover" />
+    </figure>
+    <div class="reveal">
+      <h2 class="text-3xl font-bold">🎓 الجامعة – مرحلة التحدي</h2>
+      <p class="mt-4 text-lg leading-8 text-ink/80">وصلت لهالمرحلة بدعواتك قبل جهدي. كل مادة، كل تعب، كنت أسمع صوتك يقول: شدّ حيلك يا ولدي.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="now">
+  <div class="max-w-5xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
+    <figure class="reveal">
+      <img src="https://cdn.discordapp.com/attachments/1274361437992779829/1430082321792372849/1447-04-29_08.14.22_31b548df.jpg?ex=68f87b73&is=68f729f3&hm=d89396ea7fa48876cf04c9832c5d7317a5cf88ddd0cfbab8578540563d873b82&" alt="صورة الحاضر" class="w-full rounded-2xl img-frame object-cover" />
+    </figure>
+    <div class="reveal">
+      <h2 class="text-3xl font-bold">👨‍💼 الحاضر  </h2>
+      <p class="mt-4 text-lg leading-8 text-ink/80">اليوم صرت أمشي بثقة، مو لأني صرت كبير، لكن لأني أشوفك كل يوم في تصرفي وصبري.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-sand/40" id="final">
+  <div class="max-w-5xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
+    <figure class="reveal">
+      <img src="https://cdn.discordapp.com/attachments/1274361437992779829/1430082322677370921/1447-04-29_08.15.14_d99d6da0.jpg?ex=68f87b73&is=68f729f3&hm=9e84b5e653f13725bfdccddfa55ed0873c2d5f6304e451f126145e440e2ced7d&" alt="صورة الختام مع الأب" class="w-full rounded-2xl img-frame object-cover" />
+    </figure>
+    <div class="reveal">
+      <h2 class="text-3xl font-bold">الختام – الرسالة</h2>
+      <p class="mt-4 text-lg leading-8 text-ink/80">كل ما كبرت سنة، يزيد يقيني إنك كنت بطلي الحقيقي، وإن كل نجاح أحققه هو سطر جديد من اسمك.</p>
+      <h3 class="mt-8 text-4xl md:text-5xl font-extrabold">يا أبوي… أنا امتدادك</h3>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="poem">
+<div class="max-w-3xl mx-auto text-center">
+<div class="reveal">
+<h2 class="text-3xl font-bold mb-6">💬 القصيدة – وعدٌ بصوت القلب</h2>
+<p class="poem-line">منك البداية يا سنا أيّامي</p>
+<p class="poem-line">ومن خطوتك يبدأ طريق دروبي</p>
+<p class="poem-line">علمتني إن الرجولة احترامٍ وقيامِ</p>
+<p class="poem-line">وإن الحلم ما يجي بدون تعبٍ قاسيٍ وصعبي</p>
+<p class="poem-line">يا نبع طيّب ما جفّ يومٍ قدامي</p>
+<p class="poem-line">ويا ظلّ ما مال، ولا خان محبوبي</p>
+<p class="poem-line">أقسمت قدّامك أحقق مرامي</p>
+<p class="poem-line">وأشوف فخرك بعيني قبل ما تشوفي</p>
+<p class="poem-line">في الجامعة بشد حيلي وأبني مقامي</p>
+<p class="poem-line">ما عاد في بالي تهاون ولا غروبي</p>
+<p class="poem-line">أبيك ترفع راسك، وتقول "هذا ولدي"</p>
+<p class="poem-line">ذاك التعب أثمر، وهذا ثمـر جهدي وتعوبي</p>
+</div>
+</div>
+</section>
+
+<script>
+  window.addEventListener('load',()=>{
+    if(window.gsap&&window.ScrollTrigger){
+      gsap.registerPlugin(ScrollTrigger);
+      document.querySelectorAll('.reveal').forEach(el=>{
+        gsap.fromTo(el,{opacity:0,y:30},{opacity:1,y:0,duration:0.9,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 80%',toggleActions:'play none none reverse'}});
+      });
+    }
+  });
+</script>
+</body>
+</html>
